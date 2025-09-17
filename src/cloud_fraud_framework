@@ -1,0 +1,47 @@
+// Cloud-Based Fraud Detection Framework
+digraph {
+	node [fontname=Helvetica fontsize=10 shape=rectangle style=filled]
+	A [label="Data Source / Data Collection Layer" fillcolor="#AED6F1"]
+	B [label="Data Preprocessing Layer" fillcolor="#A9DFBF"]
+	C [label="Feature Engineering Module" fillcolor="#F9E79F"]
+	D [label="Model Training" fillcolor="#F5B7B1"]
+	E [label="Model Evaluation" fillcolor="#D2B4DE"]
+	F [label="Fraud Prediction / Inference Engine" fillcolor="#FAD7A0"]
+	G [label="Alert and Reporting System" fillcolor="#85C1E9"]
+	B1 [label="Data Cleaning
+(Removing duplicates & inconsistencies)" fillcolor="#ABEBC6"]
+	B2 [label="Normalization
+(Scaling features)" fillcolor="#ABEBC6"]
+	B3 [label="Handling Imbalance
+(SMOTE)" fillcolor="#ABEBC6"]
+	C1 [label="Feature Selection
+(Select relevant features)" fillcolor="#FCF3CF"]
+	C2 [label="Dimensionality Reduction
+(PCA or scaling)" fillcolor="#FCF3CF"]
+	D1 [label="Logistic Regression (LR)" fillcolor="#F5CBA7"]
+	D2 [label="Random Forest (RF)" fillcolor="#F5CBA7"]
+	D2 [label="Decision Tree (DT)" fillcolor="#F5CBA7"]
+	D3 [label="Neural Networks (with oversampling)" fillcolor="#F5CBA7"]
+	D4 [label="K-Nearest Neighbors (KNN)" fillcolor="#F5CBA7"]
+	D5 [label=SVM fillcolor="#F5CBA7"]
+	E1 [label="Metrics: Accuracy, Precision, Recall, F1-score, AUC-ROC" fillcolor="#D7BDE2"]
+	E2 [label="Cross-validation: 10-fold" fillcolor="#D7BDE2"]
+	A -> B
+	B -> B1
+	B -> B2
+	B -> B3
+	B -> C
+	C -> C1
+	C -> C2
+	C -> D
+	D -> D1
+	D -> D2
+	D -> D3
+	D -> D4
+	D -> D5
+	D -> E
+	E -> E1
+	E -> E2
+	E -> F
+	F -> G
+}
